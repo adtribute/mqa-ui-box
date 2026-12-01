@@ -117,7 +117,8 @@
   "resolutions": {
     "cheerio": "1.0.0-rc.12",
     "glob": "^14.0.7",
-    "minimatch": "^11.0.10"
+    "minimatch": "^11.0.10",
+    "tar": "^8.0.4"
   },
   "c8": {
     "all": true,
