@@ -4078,9 +4078,9 @@ stack-utils@^2.0.6:
     escape-string-regexp "^2.0.0"
 
 storybook@^10.6.5:
-  version "10.6.5"
-  resolved "https://registry.yarnpkg.com/storybook/-/storybook-10.6.5.tgz#9fc7e7de1275156f84d9055f6be98ade10c55b92"
-  integrity sha512-qurC38Nx4PDF9YIq6GO95dpUx8a3B9AZwlcHBo4cOI9At09ifjQRsqcwcdOf2YX0cpVhFKmHkI20SWCrxqYQrg==
+  version "10.6.9"
+  resolved "https://registry.yarnpkg.com/storybook/-/storybook-10.6.9.tgz#cf6f895e75a90cfffc22abb7d52911528bd851f4"
+  integrity sha512-oHrKKrDqpvIgwo8631SlHR/20pSOKStm5PQ+SxXXjSanE+xnQwu0az+n7GaBCpNKOOzrgfiA+ML+o2TcwLAQ9g==
   dependencies:
     "@storybook/global" "^5.0.0"
     "@storybook/icons" "^2.0.2"
